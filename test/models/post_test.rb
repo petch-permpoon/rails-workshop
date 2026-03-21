@@ -53,4 +53,22 @@ class PostTest < ActiveSupport::TestCase
     assert_not post.valid?
     assert_includes post.errors[:body], "can't be blank"
   end
+
+  test "post can have tags" do
+    user = User.create!(email: "tag@test.com", password: "password")
+
+    post = Post.create!(
+      title: "Tagged Post",
+      body: "content",  
+      published: false,
+      user: user
+    )
+
+    tag = Tag.create!(name: "Rails")
+
+    post.tags << tag
+
+    assert_includes post.tags, tag
+    assert_includes tag.posts, post
+  end
 end
