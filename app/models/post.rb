@@ -13,4 +13,7 @@ class Post < ApplicationRecord
       errors.add(:base, "Published posts cannot be edited")
     end
   end
+  has_many :comments, dependent: :destroy
+  has_many :post_tags
+  has_many :tags, through: :post_tags
 end

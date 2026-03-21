@@ -13,4 +13,8 @@ puts "Seeding posts..."
   end
 end
 
+%w[Ruby Rails Database Testing Hotwire].each do |name|
+  Tag.find_or_create_by!(name: name)
+end
+
 puts "Seeded #{Post.count} posts."

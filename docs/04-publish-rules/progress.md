@@ -1,8 +1,8 @@
 ---
 branch: 04-publish-rules
-student: ""
-group: ""
-date: ""
+student: "permpoon poolperm"
+group: "hinghoihome"
+date: "21/03/2026"
 mode: ""
 ---
 
@@ -14,19 +14,22 @@ mode: ""
 - Explained why:
 
 ### Checkpoint 2: Test-First Meaning
-- Understood fail-first:
+- Understood fail-first: ✅
 
 ### Checkpoint 3: changed? vs published_changed?
-- Explained difference:
-- Understood combined logic:
+- Explained difference: ✅
+- Understood combined logic: ✅
 
 ### Challenge: Write Test
-- Completed without hints:
-- Hints used:
-- Time:
-- Test passes:
+- Completed without hints: ✅
+- Hints used: 0
+- Time: ~35 min
+- Test passes: ✅
 
 ### Interaction Log
+- [13:XX] question: ActiveRecord::ConnectionNotEstablished + test_helper missing; fixed and ran test green
+- [13:XX] type: how-to
+- [13:XX] independence: tried-first
 
 ### Branch Summary
 - started:

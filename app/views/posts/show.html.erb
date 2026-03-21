@@ -53,4 +53,12 @@
       <%= f.submit "Comment", class: "bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 cursor-pointer" %>
     <% end %>
   <% end %>
+
+  <div class="flex flex-wrap gap-2 mt-2">
+    <% @post.tags.each do |tag| %>
+      <span class="inline-block bg-indigo-100 text-indigo-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">
+        <%= tag.name %>
+      </span>
+    <% end %>
+  </div>
 </div>
