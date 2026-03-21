@@ -32,6 +32,9 @@ mode: ""
 - [15:16] question: กด comment หลังใส่ input ไปแล้วได้ error 404
 - [15:16] type: hint-request
 - [15:16] independence: tried-first
+- [15:27] question: เพิ่ม test ที่พิสูจน์ว่า: comment ไม่สามารถสร้างได้ถ้าไม่มี post 
+- [15:27] type: hint-request
+- [15:27] independence: asked-directly
 
 ### Branch Summary
 - started:

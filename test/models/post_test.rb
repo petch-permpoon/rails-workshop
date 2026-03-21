@@ -23,4 +23,22 @@ class PostTest < ActiveSupport::TestCase
     assert post.update(published: true)
     assert post.published?
   end
+
+  test "comment cannot be created without post" do
+    user = User.create!(email: "test@test.com", password: "password")
+    comment = Comment.new(body: "comment", user: user, post: nil)
+
+    assert_not comment.valid? 
+    assert_includes comment.errors[:base], "Comment must belong to a post"
+  end
+
+  test "comment cannot be created without user" do
+    user = User.create!(email: "test2@test.com", password: "password")
+
+    post = Post.create!(title: "Draft", body: "content", published: false, user: user)
+    comment = Comment.new(body: "comment", post: post, user: nil)
+    
+    assert_not comment.valid?
+    assert_includes comment.errors[:base], "Comment must belong to a user"
+  end
 end
