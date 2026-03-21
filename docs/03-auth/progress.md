@@ -21,6 +21,9 @@ mode: ""
 - Explained except clause:
 
 ### Interaction Log
+- [11:XX] question: fixed db migration conflict after devise/generator; added associations and auth lock
+- [11:XX] type: how-to
+- [11:XX] independence: tried-first
 
 ### Branch Summary
 - started:
