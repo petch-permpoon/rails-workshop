@@ -21,7 +21,12 @@ default: &default
 
 
 development:
-  <<: *default
+  adapter: postgresql
+  encoding: unicode
+  host: 127.0.0.1
+  port: 5432
+  username: oddly_honest
+  password: password
   database: oddly_honest_development
 
   # The specified database role being used to connect to PostgreSQL.
